@@ -1,7 +1,7 @@
 class Elnora < Formula
   desc "AI-powered bioprotocol optimization CLI for researchers"
   homepage "https://elnora.ai"
-  version "2.6.12"
+  version "2.6.13"
   license "Apache-2.0"
 
   livecheck do
@@ -12,22 +12,22 @@ class Elnora < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/Elnora-AI/elnora-cli/releases/download/v#{version}/elnora-macos-arm64.tar.gz"
-      sha256 "c04dd792af947b51b7ead474e1fbf401bad2d299509f93b70d76801e9b401e84"
+      sha256 "c736dfc1301e42a1899da9a2653e46b6de56fb19284da5a5c331b34af6432070"
     end
     if Hardware::CPU.intel?
       url "https://github.com/Elnora-AI/elnora-cli/releases/download/v#{version}/elnora-macos-x64.tar.gz"
-      sha256 "6a56f8a7aa39efedd17dbf5c62f28a2cad5c232a3da87f79eaa1c168d41f136e"
+      sha256 "11f903703ff8b3da7d9fccd5ca6d5635e5d1b8816827b54c857ba99e54e68ec9"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/Elnora-AI/elnora-cli/releases/download/v#{version}/elnora-linux-arm64.tar.gz"
-      sha256 "ac3a1a2c057f2556548ed135c3a095c1f1cef29c4e50699344d544febac15caa"
+      sha256 "d7440a0343aef32540ec4736b3d897e83f6fe73f42413ec5ec826c918b5f1505"
     end
     if Hardware::CPU.intel?
       url "https://github.com/Elnora-AI/elnora-cli/releases/download/v#{version}/elnora-linux-x64.tar.gz"
-      sha256 "d0825f824554abb416a7d59ca0544d05697f1f423a4108a5f0959421701b791c"
+      sha256 "169944893d30b9afc9e5aafce1a193a61611f166efafbd7f6a140155eae19295"
     end
   end
 
