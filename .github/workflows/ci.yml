@@ -30,5 +30,7 @@ jobs:
       # CLI release. Checksums are pinned in the formula, and the strict offline
       # audit still catches the failure that matters here: a leading-'v' version,
       # which is what produces a broken download URL.
+      # The version audit is skipped: it calls the `version` line redundant, but the CLI
+      # release writes that line and the download URLs are built from it.
       - name: brew audit --strict
-        run: brew audit --strict elnora-ai/cli/elnora
+        run: brew audit --strict --except=version elnora-ai/cli/elnora
